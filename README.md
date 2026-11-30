@@ -27,3 +27,11 @@ URL: `http://localhost:8080`
 **Казик**
 - `GET /players/{id}/cards` — коллекция игрока
 - `POST /players/{id}/draw` — выбить карточку (80% COMMON / 20% LEGENDARY)
+
+## Запуск
+
+```bash
+docker compose up -d        
+mvn spring-boot:run        
+./curl-requests.sh   
+```
